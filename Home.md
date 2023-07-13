@@ -4,17 +4,17 @@
 
 A barra de navegação, contém a logo da empresa e na direita contém os blocos separados, onde quando clicados, redireciona o usuário para o bloco desejado.
 
-![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/6c59be7b-03b0-4e2c-8c13-f81bad8a2137)
+![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/baa292cf-8dd5-40e8-8b36-fbf8f6ba0c76)
 
 -------
 O primeiro bloco é o "Início", onde contém um slogan da empresa e um botão de agendamento de horários.
 
-![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/bbb0f56a-f3a1-468f-9499-568b069c8405)
+![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/07007675-af4f-44d7-b9cb-04cd2d2fcee0)
 
 -------
 O segundo bloco é o "Sobre", onde dará uma introdução e uma breve história da empresa.
 
-![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/cb6f2b6a-3dba-40bd-b370-739f0c1b75b5)
+![image](https://github.com/ViiniVinicin/Projeto-Layout/assets/98802533/099bd237-7053-4150-9029-164cbf4bd252)
 
 -----
 O terceiro bloco é o "Serviços", onde apresentará uma introdução dos serviços prestados pelos cards.
